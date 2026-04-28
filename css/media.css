@@ -1,0 +1,279 @@
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px){ 
+    
+    /*header start*/
+    header {
+        padding: 10px 0;}
+
+    .logo img{
+        width:60px;}  
+        
+    .logo h1{
+        font-size:20px;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+
+/*header end*/
+
+/*hero start*/
+   
+.hero{
+    padding-bottom: 60px;}
+
+    .h_text{
+        margin: 30px 0 0;
+        text-align: center;}
+
+    .hh1{
+        margin: 10px 0 20px;
+        font-size: 35px;
+        line-height: 45px;}
+
+    .h_p2{
+        margin: 0 0 15px;
+        line-height: 25px;}
+
+    .h_img{
+        margin: 0;}
+/*hero end*/
+
+/*feature start*/
+    .f_item{
+      margin-top:30px;} 
+
+    .pb_100{
+      padding-bottom:60px;}
+/*feature end*/ 
+
+/*course start*/
+    .c_title h1{
+        font-size:30px;}
+
+    .c_item{
+        margin: 30px 0 0;}
+
+    .c_left img,.c_right img{
+            width: 20px;}
+    
+    .c_left span, .c_right span{
+            font-size: 15px;}
+
+/*course end*/   
+
+/*testimonial start*/
+.testimony{
+        padding-bottom: 60px;
+    }
+
+    .t_item{
+        margin-top:30px;
+    }
+    
+   .t_img {
+    padding: 0 50px 20px;
+   } 
+
+   .t_text{
+    text-align: center;
+   } 
+   /*testimonial end*/ 
+
+   /*footer top start*/
+    .footer_top{
+        padding:50px 0 20px;
+        text-align: center;}
+
+    .ft_details{
+        margin-bottom: 35px;
+        padding-right: 0;}
+
+    .ft_links{
+        margin-bottom: 35px;}
+    /*footer end start*/ 
+
+}
+
+
+/*Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) { 
+    
+/*header start*/
+    header {
+        padding: 10px 0;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+/*header end*/
+
+/*hero start*/
+    
+    .hero{
+    padding-bottom: 60px;}
+
+    .h_text{
+        text-align: center;
+        margin: 30px 0 0;}
+
+    .hh1{
+        margin: 10px 70px 20px;
+        font-size: 35px;
+        line-height: 45px;}
+
+    .h_p2{
+        margin: 0 50px 15px;
+        line-height: 25px;}
+
+    .h_img{
+        margin: 0 50px;}
+/*hero end*/  
+
+/*feature start*/
+    .f_item{
+      margin-top:30px;} 
+
+    .pb_100{
+      padding-bottom:60px;} 
+/*feature end*/
+
+/*course start*/
+    .c_title h1{
+        font-size:30px;}
+
+    .c_item{
+        margin: 30px 60px 0;
+       }
+
+/*course end*/  
+
+/*testimonial start*/
+    .testimony{
+        padding-bottom: 60px;
+    }
+
+    .t_item{
+        margin-top:30px;
+    }
+
+   .t_img {
+    padding: 0 120px 20px;
+   } 
+
+   .t_text{
+    text-align: center;
+   } 
+/*testimonial end*/   
+
+/*footer top start*/
+    .footer_top{
+        text-align: center;}
+
+    .ft_details{
+        margin-bottom: 35px;
+        padding-right: 70px;
+        padding-left: 70px;}
+/*footer end start*/ 
+}
+
+ /*Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+/*header start*/
+    header {
+        padding: 10px 0;}
+
+    .menu ul li a {
+      padding: 5px 5px 0 !important;}
+
+    .btn_sign{
+      margin-left:0;}
+
+/*header end*/
+
+/*hero start*/
+   .h_text{
+        text-align: center;
+        margin: 30px 0 0;}
+
+    .hh1{
+        margin: 10px 150px 20px;
+        font-size: 40px;
+        line-height: 55px;}
+
+    .h_p2{
+        margin: 0 110px 15px;
+        line-height: 30px;}
+
+    .h_img{
+        margin: 0 60px;}
+
+/*hero end*/ 
+
+/*feature start*/
+    .pb_100{
+        padding-bottom:80px;}
+
+/*feature end*/
+
+/*course start*/
+    .c_title h1{
+        font-size:30px;}
+
+    .c_item{
+        margin: 40px 80px 0;
+        text-align: center;}
+
+/*course end*/ 
+
+/*testimonial start*/
+.testimony{
+  padding-bottom: 80px;
+}
+
+.t_item{
+  margin-top:40px;} 
+/*testimonial end*/ 
+
+ /*footer top start*/
+    .footer_top{
+        text-align: center;}
+
+    .ft_details{
+        margin-bottom: 35px;
+        padding-right: 80px;
+        padding-left: 80px;
+    }
+
+    /*footer end start*/    
+}
+    
+     
+
+/*Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {
+        /*online course start*/
+        .c_left img,.c_right img{
+            width: 20px;}
+        .c_left span, .c_right span{
+            font-size: 15px;}
+        /*online course end*/
+    }
+
+/*Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+        }
+       
+
+/*Extra Extra large devices (Extra large desktops, 1400px and up)*/
+@media (min-width: 1400px) {
+    /*footer top start*/
+    .ft_details{
+        padding-right: 130px;}
+    /*footer end start*/
+
+}
